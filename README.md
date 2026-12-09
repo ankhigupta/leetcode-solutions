@@ -9,6 +9,7 @@
 | [0075-sort-colors](https://github.com/ankhigupta/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ankhigupta/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/ankhigupta/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/ankhigupta/leetcode-solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/ankhigupta/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ankhigupta/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
@@ -65,4 +66,8 @@
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ankhigupta/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/ankhigupta/leetcode-solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
